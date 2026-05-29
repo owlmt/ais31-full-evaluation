@@ -119,10 +119,10 @@ The Tirn implementation follows the spec verbatim (ยง4.6.3 pars. 894, 896, 898โ€
 
 ## 8. Acknowledgements
 
-This work is informed by discussion on LinkedIn with Dr. Stephan Ehlen (BSI), whose pointer to the AIS 20/31 reference document motivated the spec-faithful approach taken here. Any errors of interpretation in this self-assessment are the author's alone; the document is a research disclosure, not a BSI-issued evaluation.
+This work is informed by discussion on LinkedIn(https://www.linkedin.com/posts/jaime-gomez-garcia_xrngs-trngs-qrngs-share-7465674945470201857-lgU_/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAAbCeW8B3xigo7nzt_Pc7yvcX1TbHgVE8WA) with Dr. Stephan Ehlen (BSI), whose pointer to the AIS 20/31 reference document motivated the spec-faithful approach taken here. Any errors of interpretation in this self-assessment are the author's alone; the document is a research disclosure, not a BSI-issued evaluation.
 
 ## 9. Status
 
-This is a **defensive disclosure** prepared as a companion to a peer-reviewed paper on ML-KEM coin secrecy (currently in review). Subsequent work in this line will examine the impact of compromised PQC RNG paths on TLS 1.3 hybrid key exchange and SSH-PQC connection establishment.
+This is a **defensive disclosure** prepared as a companion to a under-review paper on ML-KEM coin secrecy (currently in internal review). Subsequent work in this line will examine the impact of compromised PQC RNG paths on TLS 1.3 hybrid key exchange and SSH-PQC connection establishment.
 
 The author welcomes correspondence on technical content, framework interpretation, and recommended evaluator-side mitigations.
