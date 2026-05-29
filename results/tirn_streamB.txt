@@ -1,0 +1,30 @@
+===== AIS 31 v3.0 Tirn Black-Box Test Suite — Stream B =====
+Source: AES-256-CTR keystream with PUBLIC, PRINTED key
+        KEY   = b'DEMO-256-BIT-PUBLIC-KEY-FOR-AIS3'
+        NONCE = b'AIS31DEM'
+        Construction: NIST SP 800-90A AES-CTR-DRBG; entropy of seed = 0 bits.
+Reference: BSI, "A proposal for: Functionality classes for random number
+           generators", Version 3.0, 10 September 2024, §4.6.4.
+
+TIRN(1) monobit   (par. 911, m=20000):   PASS
+    c1 = 10033; accept range {9655..10345}
+
+TIRN(2) poker χ²  (par. 912, m=20000):   PASS
+    c2 = 17.894 (15 dof); accept (1.03, 57.4)
+
+TIRN(3) MultiMMC predictor (par. 913, m=1,000,000): PASS
+    P'_global = 0.5005  P_local = 0.3893  longest_run = 18
+    min-entropy estimate = 0.9986 bits/bit; accept >= 0.95
+    runtime: 30.4s
+
+TIRN(4) LZ78Y predictor    (par. 914, m=1,000,000): PASS
+    P'_global = 0.5019  P_local = 0.3893  longest_run = 18
+    min-entropy estimate = 0.9944 bits/bit; accept >= 0.95
+    runtime: 24.7s
+
+OVERALL Tirn verdict (par. 908(a)): PASS — all four tests pass.
+
+Observation: this stream is FULLY PREDICTABLE from the printed KEY+NONCE.
+Reproducibility proven by predict_streamB.py. The fact that the spec's
+predictor-based tests (TIRN(3), TIRN(4)) cannot distinguish it from
+/dev/urandom is the central observation of the threat-model demonstration.

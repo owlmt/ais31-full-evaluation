@@ -1,0 +1,3 @@
+Stream B  -- reproduced from public KEY+NONCE: True
+            (first 4096 bytes; same construction yields ALL bytes)
+Stream A  -- same prediction matches (expected False): False

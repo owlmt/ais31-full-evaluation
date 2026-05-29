@@ -1,0 +1,22 @@
+===== AIS 31 v3.0 Tirn Black-Box Test Suite — Stream A =====
+Source: /dev/urandom (OS CSPRNG; Linux RNG, NPTRNG per BSI §5.6)
+Reference: BSI, "A proposal for: Functionality classes for random number
+           generators", Version 3.0, 10 September 2024, §4.6.4.
+
+TIRN(1) monobit   (par. 911, m=20000):   PASS
+    c1 = 9981; accept range {9655..10345}
+
+TIRN(2) poker χ²  (par. 912, m=20000):   PASS
+    c2 = 13.056 (15 dof); accept (1.03, 57.4)
+
+TIRN(3) MultiMMC predictor (par. 913, m=1,000,000): PASS
+    P'_global = 0.5024  P_local = 0.4088  longest_run = 19
+    min-entropy estimate = 0.9930 bits/bit; accept >= 0.95
+    runtime: 30.5s
+
+TIRN(4) LZ78Y predictor    (par. 914, m=1,000,000): PASS
+    P'_global = 0.5003  P_local = 0.3893  longest_run = 18
+    min-entropy estimate = 0.9990 bits/bit; accept >= 0.95
+    runtime: 24.3s
+
+OVERALL Tirn verdict (par. 908(a)): PASS — all four tests pass.
